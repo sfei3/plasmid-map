@@ -1,0 +1,12 @@
+LOCUS       pLibraryA               28 bp    DNA     circular     SYN 01-JAN-2000
+DEFINITION  Toy library plasmid A.
+ACCESSION   pLibraryA
+FEATURES             Location/Qualifiers
+     misc_feature    1..16
+                     /label="AmpR"
+     misc_feature    17..28
+                     /label="insert_A"
+ORIGIN
+        1 aaaaccccgg ggttttatga aaacctaa
+//
+

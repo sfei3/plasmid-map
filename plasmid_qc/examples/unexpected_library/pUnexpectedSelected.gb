@@ -1,0 +1,10 @@
+LOCUS       pUnexpectedSelected     60 bp    DNA     circular     SYN 01-JAN-2000
+DEFINITION  Toy selected plasmid for unexpected segment reporting.
+ACCESSION   pUnexpectedSelected
+FEATURES             Location/Qualifiers
+     misc_feature    1..60
+                     /label="selected_insert"
+ORIGIN
+        1 cagcactata acaaagttgt accgttagtt ctcccagcta agagcccgcg cttctggggc
+//
+

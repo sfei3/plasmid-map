@@ -1,0 +1,15 @@
+LOCUS       pQCExample              36 bp    DNA     circular     SYN 01-JAN-2000
+DEFINITION  Minimal plasmid QC example reference.
+ACCESSION   pQCExample
+FEATURES             Location/Qualifiers
+     CDS             1..9
+                     /gene="toy_cds"
+                     /translation="MK*"
+     promoter        10..18
+                     /label="CMV"
+     misc_feature    19..36
+                     /label="example_insert"
+ORIGIN
+        1 atgaaataa cccgggttt aaacccggg tttaaaccc
+//
+
